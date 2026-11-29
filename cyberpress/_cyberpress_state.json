@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:00:42.917+05:30",
-  "lastLink": "https://cyberpress.org/telegram-warns-iphone-users-update-ios/",
-  "lastId": "9un0bq0000",
-  "lastFilePath": "cyberpress/pages/2026/11/28/telegram-warns-iphone-users-to-update-ios-as-security-flaws-put-personal-data-at.md",
+  "updatedAt": "2026-11-30T00:00:48.757+05:30",
+  "lastLink": "https://cyberpress.org/12-year-old-linux-kernel-vulnerability-allows-remote-root-access-without-authentication/",
+  "lastId": "75l6ux0000",
+  "lastFilePath": "cyberpress/pages/2026/11/28/12-year-old-linux-kernel-vulnerability-allows-remote-root-access-without-authent.md",
   "items": [
     {
-      "id": "9un0bq0000",
-      "link": "https://cyberpress.org/telegram-warns-iphone-users-update-ios/",
-      "filePath": "cyberpress/pages/2026/11/28/telegram-warns-iphone-users-to-update-ios-as-security-flaws-put-personal-data-at.md",
-      "committedAt": "2026-11-29T12:00:42.917+05:30",
-      "title": "Telegram Warns iPhone Users to Update iOS as Security Flaws Put Personal Data at Risk"
+      "id": "75l6ux0000",
+      "link": "https://cyberpress.org/12-year-old-linux-kernel-vulnerability-allows-remote-root-access-without-authentication/",
+      "filePath": "cyberpress/pages/2026/11/28/12-year-old-linux-kernel-vulnerability-allows-remote-root-access-without-authent.md",
+      "committedAt": "2026-11-30T00:00:48.757+05:30",
+      "title": "12-Year-Old Linux Kernel Vulnerability Allows Remote Root Access Without Authentication"
     }
   ]
 }

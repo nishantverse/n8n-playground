@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T12:01:04.783+05:30",
-  "lastLink": "https://cyberpress.org/hackers-breach-industrial-refrigeration-systems/",
-  "lastId": "1ptf7gi000",
-  "lastFilePath": "cyberpress/pages/2026/11/28/hackers-breach-industrial-refrigeration-systems-and-set-freezer-temperatures-to-.md",
+  "updatedAt": "2026-12-01T00:00:23.506+05:30",
+  "lastLink": "https://cyberpress.org/digit-platform-sql-injection/",
+  "lastId": "vwenlu0000",
+  "lastFilePath": "cyberpress/pages/2026/11/30/cert-in-flags-critical-sql-injection-vulnerability-in-digit-government-platform-.md",
   "items": [
     {
-      "id": "1ptf7gi000",
-      "link": "https://cyberpress.org/hackers-breach-industrial-refrigeration-systems/",
-      "filePath": "cyberpress/pages/2026/11/28/hackers-breach-industrial-refrigeration-systems-and-set-freezer-temperatures-to-.md",
-      "committedAt": "2026-11-30T12:01:04.783+05:30",
-      "title": "Hackers Breach Industrial Refrigeration Systems and Set Freezer Temperatures to 100°C"
+      "id": "vwenlu0000",
+      "link": "https://cyberpress.org/digit-platform-sql-injection/",
+      "filePath": "cyberpress/pages/2026/11/30/cert-in-flags-critical-sql-injection-vulnerability-in-digit-government-platform-.md",
+      "committedAt": "2026-12-01T00:00:23.506+05:30",
+      "title": "CERT-In Flags Critical SQL Injection Vulnerability in DIGIT Government Platform, Putting Sensitive Data at Risk"
     }
   ]
 }

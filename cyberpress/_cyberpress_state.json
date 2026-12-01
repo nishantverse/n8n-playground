@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T00:00:23.506+05:30",
-  "lastLink": "https://cyberpress.org/digit-platform-sql-injection/",
-  "lastId": "vwenlu0000",
-  "lastFilePath": "cyberpress/pages/2026/11/30/cert-in-flags-critical-sql-injection-vulnerability-in-digit-government-platform-.md",
+  "updatedAt": "2026-12-01T12:00:24.616+05:30",
+  "lastLink": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
+  "lastId": "nn04vl0000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/fbi-warns-hackers-are-using-ai-stolen-credentials-and-malicious-software-updates.md",
   "items": [
     {
-      "id": "vwenlu0000",
-      "link": "https://cyberpress.org/digit-platform-sql-injection/",
-      "filePath": "cyberpress/pages/2026/11/30/cert-in-flags-critical-sql-injection-vulnerability-in-digit-government-platform-.md",
-      "committedAt": "2026-12-01T00:00:23.506+05:30",
-      "title": "CERT-In Flags Critical SQL Injection Vulnerability in DIGIT Government Platform, Putting Sensitive Data at Risk"
+      "id": "nn04vl0000",
+      "link": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
+      "filePath": "cyberpress/pages/2026/12/01/fbi-warns-hackers-are-using-ai-stolen-credentials-and-malicious-software-updates.md",
+      "committedAt": "2026-12-01T12:00:24.616+05:30",
+      "title": "FBI Warns Hackers Are Using AI, Stolen Credentials, and Malicious Software Updates to Breach Networks"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T12:00:24.616+05:30",
-  "lastLink": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
-  "lastId": "nn04vl0000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/fbi-warns-hackers-are-using-ai-stolen-credentials-and-malicious-software-updates.md",
+  "updatedAt": "2026-12-02T00:00:23.915+05:30",
+  "lastLink": "https://cyberpress.org/turnitin-security-flaws/",
+  "lastId": "15cr4od000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-exploit-turnitin-security-flaws-to-access-student-and-educator-account-i.md",
   "items": [
     {
-      "id": "nn04vl0000",
-      "link": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
-      "filePath": "cyberpress/pages/2026/12/01/fbi-warns-hackers-are-using-ai-stolen-credentials-and-malicious-software-updates.md",
-      "committedAt": "2026-12-01T12:00:24.616+05:30",
-      "title": "FBI Warns Hackers Are Using AI, Stolen Credentials, and Malicious Software Updates to Breach Networks"
+      "id": "15cr4od000",
+      "link": "https://cyberpress.org/turnitin-security-flaws/",
+      "filePath": "cyberpress/pages/2026/12/01/hackers-exploit-turnitin-security-flaws-to-access-student-and-educator-account-i.md",
+      "committedAt": "2026-12-02T00:00:23.915+05:30",
+      "title": "Hackers Exploit Turnitin Security Flaws to Access Student and Educator Account Information"
     }
   ]
 }

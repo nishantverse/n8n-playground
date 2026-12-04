@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T12:00:30.725+05:30",
-  "lastLink": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
-  "lastId": "1c6cza9000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
+  "updatedAt": "2026-12-05T00:00:23.675+05:30",
+  "lastLink": "https://cyberpress.org/critical-magento-openmage-flaw/",
+  "lastId": "bteh620000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
   "items": [
     {
-      "id": "1c6cza9000",
-      "link": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
-      "filePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
-      "committedAt": "2026-12-04T12:00:30.725+05:30",
-      "title": "AWS Warns AI System Exploit Attempts Surge 800% as Hackers Target Cloud Credentials"
+      "id": "bteh620000",
+      "link": "https://cyberpress.org/critical-magento-openmage-flaw/",
+      "filePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
+      "committedAt": "2026-12-05T00:00:23.675+05:30",
+      "title": "Critical Magento OpenMage Flaw Could Let Hackers Execute Malicious Code on E-Commerce Servers"
     }
   ]
 }

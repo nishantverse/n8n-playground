@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:00:23.448+05:30",
-  "lastLink": "https://cyberpress.org/exploit-critical-vbulletin2shell-flaw/",
-  "lastId": "1id20k9000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-could-exploit-critical-vbulletin2shell-flaw-to-take-over-forum-servers-w.md",
+  "updatedAt": "2026-12-04T12:00:30.725+05:30",
+  "lastLink": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
+  "lastId": "1c6cza9000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
   "items": [
     {
-      "id": "1id20k9000",
-      "link": "https://cyberpress.org/exploit-critical-vbulletin2shell-flaw/",
-      "filePath": "cyberpress/pages/2026/12/03/hackers-could-exploit-critical-vbulletin2shell-flaw-to-take-over-forum-servers-w.md",
-      "committedAt": "2026-12-04T00:00:23.448+05:30",
-      "title": "Hackers Could Exploit Critical vBulletin2Shell Flaw to Take Over Forum Servers Without Login"
+      "id": "1c6cza9000",
+      "link": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
+      "filePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
+      "committedAt": "2026-12-04T12:00:30.725+05:30",
+      "title": "AWS Warns AI System Exploit Attempts Surge 800% as Hackers Target Cloud Credentials"
     }
   ]
 }

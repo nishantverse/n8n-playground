@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T00:00:23.675+05:30",
-  "lastLink": "https://cyberpress.org/critical-magento-openmage-flaw/",
-  "lastId": "bteh620000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
+  "updatedAt": "2026-12-05T12:00:29.767+05:30",
+  "lastLink": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
+  "lastId": "167w5br000",
+  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
   "items": [
     {
-      "id": "bteh620000",
-      "link": "https://cyberpress.org/critical-magento-openmage-flaw/",
-      "filePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
-      "committedAt": "2026-12-05T00:00:23.675+05:30",
-      "title": "Critical Magento OpenMage Flaw Could Let Hackers Execute Malicious Code on E-Commerce Servers"
+      "id": "167w5br000",
+      "link": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
+      "filePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
+      "committedAt": "2026-12-05T12:00:29.767+05:30",
+      "title": "Hackers Exploit GeoVision Camera Software to Disable Microsoft Defender and Install Crypto Miners"
     }
   ]
 }

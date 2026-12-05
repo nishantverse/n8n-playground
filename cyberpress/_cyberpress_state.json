@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:00:29.767+05:30",
-  "lastLink": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
-  "lastId": "167w5br000",
-  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
+  "updatedAt": "2026-12-06T00:02:53.636+05:30",
+  "lastLink": "https://cyberpress.org/doordash-confirms-security-incident/",
+  "lastId": "1an6fnp000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
   "items": [
     {
-      "id": "167w5br000",
-      "link": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
-      "filePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
-      "committedAt": "2026-12-05T12:00:29.767+05:30",
-      "title": "Hackers Exploit GeoVision Camera Software to Disable Microsoft Defender and Install Crypto Miners"
+      "id": "1an6fnp000",
+      "link": "https://cyberpress.org/doordash-confirms-security-incident/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
+      "committedAt": "2026-12-06T00:02:53.636+05:30",
+      "title": "Hackers Breach DoorDash Systems, Exposing Personal Information of Delivery Drivers"
     }
   ]
 }

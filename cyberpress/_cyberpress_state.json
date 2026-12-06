@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:02:53.636+05:30",
-  "lastLink": "https://cyberpress.org/doordash-confirms-security-incident/",
-  "lastId": "1an6fnp000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
+  "updatedAt": "2026-12-06T12:00:43.467+05:30",
+  "lastLink": "https://cyberpress.org/hackers-hijack-n-central-servers/",
+  "lastId": "crh51z0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-exploit-4everable2shell-to-take-control-of-n-central-servers-and-install.md",
   "items": [
     {
-      "id": "1an6fnp000",
-      "link": "https://cyberpress.org/doordash-confirms-security-incident/",
-      "filePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
-      "committedAt": "2026-12-06T00:02:53.636+05:30",
-      "title": "Hackers Breach DoorDash Systems, Exposing Personal Information of Delivery Drivers"
+      "id": "crh51z0000",
+      "link": "https://cyberpress.org/hackers-hijack-n-central-servers/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-exploit-4everable2shell-to-take-control-of-n-central-servers-and-install.md",
+      "committedAt": "2026-12-06T12:00:43.467+05:30",
+      "title": "Hackers Exploit 4EverAble2Shell to Take Control of N-central Servers and Install Crypto Miners"
     }
   ]
 }

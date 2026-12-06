@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:00:43.467+05:30",
-  "lastLink": "https://cyberpress.org/hackers-hijack-n-central-servers/",
-  "lastId": "crh51z0000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-exploit-4everable2shell-to-take-control-of-n-central-servers-and-install.md",
+  "updatedAt": "2026-12-07T00:00:49.974+05:30",
+  "lastLink": "https://cyberpress.org/canon-scanner-masks-malware/",
+  "lastId": "1y6bhoe000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-hide-malware-behind-signed-canon-scanner-to-hijack-windows-processes.md",
   "items": [
     {
-      "id": "crh51z0000",
-      "link": "https://cyberpress.org/hackers-hijack-n-central-servers/",
-      "filePath": "cyberpress/pages/2026/12/04/hackers-exploit-4everable2shell-to-take-control-of-n-central-servers-and-install.md",
-      "committedAt": "2026-12-06T12:00:43.467+05:30",
-      "title": "Hackers Exploit 4EverAble2Shell to Take Control of N-central Servers and Install Crypto Miners"
+      "id": "1y6bhoe000",
+      "link": "https://cyberpress.org/canon-scanner-masks-malware/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-hide-malware-behind-signed-canon-scanner-to-hijack-windows-processes.md",
+      "committedAt": "2026-12-07T00:00:49.974+05:30",
+      "title": "Hackers Hide Malware Behind Signed Canon Scanner to Hijack Windows Processes"
     }
   ]
 }

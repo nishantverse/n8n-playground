@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:00:23.992+05:30",
-  "lastLink": "https://cyberpress.org/cisa-critical-microsoft-azure-flaw/",
-  "lastId": "14er0ix000",
-  "lastFilePath": "cyberpress/pages/2026/12/07/cisa-warns-hackers-are-exploiting-critical-microsoft-azure-flaw-to-access-cloud-.md",
+  "updatedAt": "2026-12-08T00:00:23.574+05:30",
+  "lastLink": "https://cyberpress.org/critical-telegram-audio-playback-vulnerability/",
+  "lastId": "b0qg0t0000",
+  "lastFilePath": "cyberpress/pages/2026/12/07/critical-telegram-audio-playback-vulnerability-could-allow-one-click-device-comp.md",
   "items": [
     {
-      "id": "14er0ix000",
-      "link": "https://cyberpress.org/cisa-critical-microsoft-azure-flaw/",
-      "filePath": "cyberpress/pages/2026/12/07/cisa-warns-hackers-are-exploiting-critical-microsoft-azure-flaw-to-access-cloud-.md",
-      "committedAt": "2026-12-07T12:00:23.992+05:30",
-      "title": "CISA Warns Hackers Are Exploiting Critical Microsoft Azure Flaw to Access Cloud Secrets Without Login"
+      "id": "b0qg0t0000",
+      "link": "https://cyberpress.org/critical-telegram-audio-playback-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/07/critical-telegram-audio-playback-vulnerability-could-allow-one-click-device-comp.md",
+      "committedAt": "2026-12-08T00:00:23.574+05:30",
+      "title": "Critical Telegram Audio Playback Vulnerability Could Allow One-Click Device Compromise"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T00:00:49.974+05:30",
-  "lastLink": "https://cyberpress.org/canon-scanner-masks-malware/",
-  "lastId": "1y6bhoe000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-hide-malware-behind-signed-canon-scanner-to-hijack-windows-processes.md",
+  "updatedAt": "2026-12-07T12:00:23.992+05:30",
+  "lastLink": "https://cyberpress.org/cisa-critical-microsoft-azure-flaw/",
+  "lastId": "14er0ix000",
+  "lastFilePath": "cyberpress/pages/2026/12/07/cisa-warns-hackers-are-exploiting-critical-microsoft-azure-flaw-to-access-cloud-.md",
   "items": [
     {
-      "id": "1y6bhoe000",
-      "link": "https://cyberpress.org/canon-scanner-masks-malware/",
-      "filePath": "cyberpress/pages/2026/12/04/hackers-hide-malware-behind-signed-canon-scanner-to-hijack-windows-processes.md",
-      "committedAt": "2026-12-07T00:00:49.974+05:30",
-      "title": "Hackers Hide Malware Behind Signed Canon Scanner to Hijack Windows Processes"
+      "id": "14er0ix000",
+      "link": "https://cyberpress.org/cisa-critical-microsoft-azure-flaw/",
+      "filePath": "cyberpress/pages/2026/12/07/cisa-warns-hackers-are-exploiting-critical-microsoft-azure-flaw-to-access-cloud-.md",
+      "committedAt": "2026-12-07T12:00:23.992+05:30",
+      "title": "CISA Warns Hackers Are Exploiting Critical Microsoft Azure Flaw to Access Cloud Secrets Without Login"
     }
   ]
 }

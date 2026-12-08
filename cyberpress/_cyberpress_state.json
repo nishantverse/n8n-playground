@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T00:00:23.574+05:30",
-  "lastLink": "https://cyberpress.org/critical-telegram-audio-playback-vulnerability/",
-  "lastId": "b0qg0t0000",
-  "lastFilePath": "cyberpress/pages/2026/12/07/critical-telegram-audio-playback-vulnerability-could-allow-one-click-device-comp.md",
+  "updatedAt": "2026-12-08T12:00:23.748+05:30",
+  "lastLink": "https://cyberpress.org/apereo-hack-exposes-mfa/",
+  "lastId": "1hzqpsy000",
+  "lastFilePath": "cyberpress/pages/2026/12/08/hackers-exploit-apereo-cas-rce-vulnerability-using-ai-to-steal-9000-mfa-secrets.md",
   "items": [
     {
-      "id": "b0qg0t0000",
-      "link": "https://cyberpress.org/critical-telegram-audio-playback-vulnerability/",
-      "filePath": "cyberpress/pages/2026/12/07/critical-telegram-audio-playback-vulnerability-could-allow-one-click-device-comp.md",
-      "committedAt": "2026-12-08T00:00:23.574+05:30",
-      "title": "Critical Telegram Audio Playback Vulnerability Could Allow One-Click Device Compromise"
+      "id": "1hzqpsy000",
+      "link": "https://cyberpress.org/apereo-hack-exposes-mfa/",
+      "filePath": "cyberpress/pages/2026/12/08/hackers-exploit-apereo-cas-rce-vulnerability-using-ai-to-steal-9000-mfa-secrets.md",
+      "committedAt": "2026-12-08T12:00:23.748+05:30",
+      "title": "Hackers Exploit Apereo CAS RCE Vulnerability Using AI to Steal 9,000 MFA Secrets"
     }
   ]
 }

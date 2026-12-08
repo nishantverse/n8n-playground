@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T12:00:23.748+05:30",
-  "lastLink": "https://cyberpress.org/apereo-hack-exposes-mfa/",
-  "lastId": "1hzqpsy000",
-  "lastFilePath": "cyberpress/pages/2026/12/08/hackers-exploit-apereo-cas-rce-vulnerability-using-ai-to-steal-9000-mfa-secrets.md",
+  "updatedAt": "2026-12-09T00:00:23.903+05:30",
+  "lastLink": "https://cyberpress.org/australia-post-data-breach/",
+  "lastId": "7vr6ix0000",
+  "lastFilePath": "cyberpress/pages/2026/12/08/australia-post-data-breach-exposes-personal-information-of-5-million-customers-a.md",
   "items": [
     {
-      "id": "1hzqpsy000",
-      "link": "https://cyberpress.org/apereo-hack-exposes-mfa/",
-      "filePath": "cyberpress/pages/2026/12/08/hackers-exploit-apereo-cas-rce-vulnerability-using-ai-to-steal-9000-mfa-secrets.md",
-      "committedAt": "2026-12-08T12:00:23.748+05:30",
-      "title": "Hackers Exploit Apereo CAS RCE Vulnerability Using AI to Steal 9,000 MFA Secrets"
+      "id": "7vr6ix0000",
+      "link": "https://cyberpress.org/australia-post-data-breach/",
+      "filePath": "cyberpress/pages/2026/12/08/australia-post-data-breach-exposes-personal-information-of-5-million-customers-a.md",
+      "committedAt": "2026-12-09T00:00:23.903+05:30",
+      "title": "Australia Post Data Breach Exposes Personal Information of 5 Million Customers and 335,000 Staff"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T12:00:24.226+05:30",
-  "lastLink": "https://cyberpress.org/exchange-server-security-updates-zero-day/",
-  "lastId": "1f6vq0v000",
-  "lastFilePath": "cyberpress/pages/2026/12/09/microsoft-releases-exchange-server-security-updates-critical-zero-day-remains-un.md",
+  "updatedAt": "2026-12-10T00:00:24.118+05:30",
+  "lastLink": "https://cyberpress.org/rctea-exploits-weak-passwords/",
+  "lastId": "tsm3tx0000",
+  "lastFilePath": "cyberpress/pages/2026/12/09/hackers-exploit-weak-router-passwords-to-spread-rctea-botnet-and-prepare-ddos-at.md",
   "items": [
     {
-      "id": "1f6vq0v000",
-      "link": "https://cyberpress.org/exchange-server-security-updates-zero-day/",
-      "filePath": "cyberpress/pages/2026/12/09/microsoft-releases-exchange-server-security-updates-critical-zero-day-remains-un.md",
-      "committedAt": "2026-12-09T12:00:24.226+05:30",
-      "title": "Microsoft Releases Exchange Server Security Updates, Critical Zero-Day Remains Unfixed"
+      "id": "tsm3tx0000",
+      "link": "https://cyberpress.org/rctea-exploits-weak-passwords/",
+      "filePath": "cyberpress/pages/2026/12/09/hackers-exploit-weak-router-passwords-to-spread-rctea-botnet-and-prepare-ddos-at.md",
+      "committedAt": "2026-12-10T00:00:24.118+05:30",
+      "title": "Hackers Exploit Weak Router Passwords to Spread RCtea Botnet and Prepare DDoS Attacks"
     }
   ]
 }

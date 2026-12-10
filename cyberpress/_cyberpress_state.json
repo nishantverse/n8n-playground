@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T00:00:24.118+05:30",
-  "lastLink": "https://cyberpress.org/rctea-exploits-weak-passwords/",
-  "lastId": "tsm3tx0000",
-  "lastFilePath": "cyberpress/pages/2026/12/09/hackers-exploit-weak-router-passwords-to-spread-rctea-botnet-and-prepare-ddos-at.md",
+  "updatedAt": "2026-12-10T12:00:23.939+05:30",
+  "lastLink": "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach/",
+  "lastId": "1wzq0ql000",
+  "lastFilePath": "cyberpress/pages/2026/12/10/hashicorp-confirms-hcp-terraform-breach-suspends-cloud-services-after-cyberattac.md",
   "items": [
     {
-      "id": "tsm3tx0000",
-      "link": "https://cyberpress.org/rctea-exploits-weak-passwords/",
-      "filePath": "cyberpress/pages/2026/12/09/hackers-exploit-weak-router-passwords-to-spread-rctea-botnet-and-prepare-ddos-at.md",
-      "committedAt": "2026-12-10T00:00:24.118+05:30",
-      "title": "Hackers Exploit Weak Router Passwords to Spread RCtea Botnet and Prepare DDoS Attacks"
+      "id": "1wzq0ql000",
+      "link": "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach/",
+      "filePath": "cyberpress/pages/2026/12/10/hashicorp-confirms-hcp-terraform-breach-suspends-cloud-services-after-cyberattac.md",
+      "committedAt": "2026-12-10T12:00:23.939+05:30",
+      "title": "HashiCorp Confirms HCP Terraform Breach, Suspends Cloud Services After Cyberattack"
     }
   ]
 }

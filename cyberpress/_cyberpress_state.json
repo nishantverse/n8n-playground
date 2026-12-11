@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T00:00:23.738+05:30",
-  "lastLink": "https://cyberpress.org/critical-microsoft-iis-flaw-2/",
-  "lastId": "1sk9oi0000",
-  "lastFilePath": "cyberpress/pages/2026/12/10/hackers-exploit-critical-microsoft-iis-flaw-to-deploy-malware-on-532-servers.md",
+  "updatedAt": "2026-12-11T12:00:23.553+05:30",
+  "lastLink": "https://cyberpress.org/cisco-patches-secure-email-gateway-flaw/",
+  "lastId": "xgj1x20000",
+  "lastFilePath": "cyberpress/pages/2026/12/10/cisco-patches-actively-exploited-secure-email-gateway-code-injection-for-root-le.md",
   "items": [
     {
-      "id": "1sk9oi0000",
-      "link": "https://cyberpress.org/critical-microsoft-iis-flaw-2/",
-      "filePath": "cyberpress/pages/2026/12/10/hackers-exploit-critical-microsoft-iis-flaw-to-deploy-malware-on-532-servers.md",
-      "committedAt": "2026-12-11T00:00:23.738+05:30",
-      "title": "Hackers Exploit Critical Microsoft IIS Flaw to Deploy Malware on 532 Servers"
+      "id": "xgj1x20000",
+      "link": "https://cyberpress.org/cisco-patches-secure-email-gateway-flaw/",
+      "filePath": "cyberpress/pages/2026/12/10/cisco-patches-actively-exploited-secure-email-gateway-code-injection-for-root-le.md",
+      "committedAt": "2026-12-11T12:00:23.553+05:30",
+      "title": "Cisco Patches Actively Exploited Secure Email Gateway Code Injection for Root-Level Access"
     }
   ]
 }

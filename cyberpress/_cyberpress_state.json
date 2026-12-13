@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T00:00:23.554+05:30",
-  "lastLink": "https://cyberpress.org/ryanair-confirms-data-breach/",
-  "lastId": "13qwbxa000",
-  "lastFilePath": "cyberpress/pages/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers-after-apexx-payment-prov.md",
+  "updatedAt": "2026-12-13T12:00:29.500+05:30",
+  "lastLink": "https://cyberpress.org/massive-rmm-malware-infrastructure/",
+  "lastId": "1aw4xfa000",
+  "lastFilePath": "cyberpress/pages/2026/12/12/massive-rmm-malware-infrastructure-with-30000-registered-agents-exposed.md",
   "items": [
     {
-      "id": "13qwbxa000",
-      "link": "https://cyberpress.org/ryanair-confirms-data-breach/",
-      "filePath": "cyberpress/pages/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers-after-apexx-payment-prov.md",
-      "committedAt": "2026-12-13T00:00:23.554+05:30",
-      "title": "Ryanair Confirms Data Breach Affecting 500,000 Customers After APEXX Payment Provider Hack"
+      "id": "1aw4xfa000",
+      "link": "https://cyberpress.org/massive-rmm-malware-infrastructure/",
+      "filePath": "cyberpress/pages/2026/12/12/massive-rmm-malware-infrastructure-with-30000-registered-agents-exposed.md",
+      "committedAt": "2026-12-13T12:00:29.500+05:30",
+      "title": "Massive RMM Malware Infrastructure With 30,000 Registered Agents Exposed"
     }
   ]
 }

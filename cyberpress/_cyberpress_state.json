@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:00:29.500+05:30",
-  "lastLink": "https://cyberpress.org/massive-rmm-malware-infrastructure/",
-  "lastId": "1aw4xfa000",
-  "lastFilePath": "cyberpress/pages/2026/12/12/massive-rmm-malware-infrastructure-with-30000-registered-agents-exposed.md",
+  "updatedAt": "2026-12-14T00:00:35.777+05:30",
+  "lastLink": "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach-2/",
+  "lastId": "jm5t4j0000",
+  "lastFilePath": "cyberpress/pages/2026/12/12/hashicorp-confirms-hcp-terraform-security-breach-affecting-customers-suspends-cl.md",
   "items": [
     {
-      "id": "1aw4xfa000",
-      "link": "https://cyberpress.org/massive-rmm-malware-infrastructure/",
-      "filePath": "cyberpress/pages/2026/12/12/massive-rmm-malware-infrastructure-with-30000-registered-agents-exposed.md",
-      "committedAt": "2026-12-13T12:00:29.500+05:30",
-      "title": "Massive RMM Malware Infrastructure With 30,000 Registered Agents Exposed"
+      "id": "jm5t4j0000",
+      "link": "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach-2/",
+      "filePath": "cyberpress/pages/2026/12/12/hashicorp-confirms-hcp-terraform-security-breach-affecting-customers-suspends-cl.md",
+      "committedAt": "2026-12-14T00:00:35.777+05:30",
+      "title": "HashiCorp Confirms HCP Terraform Security Breach Affecting Customers, Suspends Cloud Services"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T00:00:35.777+05:30",
-  "lastLink": "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach-2/",
-  "lastId": "jm5t4j0000",
-  "lastFilePath": "cyberpress/pages/2026/12/12/hashicorp-confirms-hcp-terraform-security-breach-affecting-customers-suspends-cl.md",
+  "updatedAt": "2026-12-14T12:00:23.366+05:30",
+  "lastLink": "https://cyberpress.org/artex-hackers-exploit-nemesiis-rce-flaw/",
+  "lastId": "1ynhzap000",
+  "lastFilePath": "cyberpress/pages/2026/12/14/artex-hackers-exploit-nemesiis-rce-flaw-to-breach-81-us-government-servers.md",
   "items": [
     {
-      "id": "jm5t4j0000",
-      "link": "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach-2/",
-      "filePath": "cyberpress/pages/2026/12/12/hashicorp-confirms-hcp-terraform-security-breach-affecting-customers-suspends-cl.md",
-      "committedAt": "2026-12-14T00:00:35.777+05:30",
-      "title": "HashiCorp Confirms HCP Terraform Security Breach Affecting Customers, Suspends Cloud Services"
+      "id": "1ynhzap000",
+      "link": "https://cyberpress.org/artex-hackers-exploit-nemesiis-rce-flaw/",
+      "filePath": "cyberpress/pages/2026/12/14/artex-hackers-exploit-nemesiis-rce-flaw-to-breach-81-us-government-servers.md",
+      "committedAt": "2026-12-14T12:00:23.366+05:30",
+      "title": "ARTEX Hackers Exploit NemesIIS RCE Flaw to Breach 81 U.S. Government Servers"
     }
   ]
 }

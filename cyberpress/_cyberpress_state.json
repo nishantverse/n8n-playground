@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T12:00:23.366+05:30",
-  "lastLink": "https://cyberpress.org/artex-hackers-exploit-nemesiis-rce-flaw/",
-  "lastId": "1ynhzap000",
-  "lastFilePath": "cyberpress/pages/2026/12/14/artex-hackers-exploit-nemesiis-rce-flaw-to-breach-81-us-government-servers.md",
+  "updatedAt": "2026-12-15T12:00:23.371+05:30",
+  "lastLink": "https://cyberpress.org/microsoft-iis-vulnerability/",
+  "lastId": "1kkywdz000",
+  "lastFilePath": "cyberpress/pages/2026/12/15/ai-powered-hackers-exploit-microsoft-iis-vulnerability-to-breach-80-us-governmen.md",
   "items": [
     {
-      "id": "1ynhzap000",
-      "link": "https://cyberpress.org/artex-hackers-exploit-nemesiis-rce-flaw/",
-      "filePath": "cyberpress/pages/2026/12/14/artex-hackers-exploit-nemesiis-rce-flaw-to-breach-81-us-government-servers.md",
-      "committedAt": "2026-12-14T12:00:23.366+05:30",
-      "title": "ARTEX Hackers Exploit NemesIIS RCE Flaw to Breach 81 U.S. Government Servers"
+      "id": "1kkywdz000",
+      "link": "https://cyberpress.org/microsoft-iis-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/15/ai-powered-hackers-exploit-microsoft-iis-vulnerability-to-breach-80-us-governmen.md",
+      "committedAt": "2026-12-15T12:00:23.371+05:30",
+      "title": "AI-Powered Hackers Exploit Microsoft IIS Vulnerability to Breach 80 U.S. Government Agencies"
     }
   ]
 }

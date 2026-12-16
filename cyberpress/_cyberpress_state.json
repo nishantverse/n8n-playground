@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:00:23.787+05:30",
-  "lastLink": "https://cyberpress.org/apple-ios-27-3-update/",
-  "lastId": "63naz20000",
-  "lastFilePath": "cyberpress/pages/2026/12/15/apple-ios-273-update-patches-137-security-vulnerabilities-across-iphone-and-ipad.md",
+  "updatedAt": "2026-12-16T12:00:23.953+05:30",
+  "lastLink": "https://cyberpress.org/oracle-virtualbox-7-2-24-update/",
+  "lastId": "inr4q40000",
+  "lastFilePath": "cyberpress/pages/2026/12/16/oracle-virtualbox-7224-update-fixes-multiple-security-vulnerabilities.md",
   "items": [
     {
-      "id": "63naz20000",
-      "link": "https://cyberpress.org/apple-ios-27-3-update/",
-      "filePath": "cyberpress/pages/2026/12/15/apple-ios-273-update-patches-137-security-vulnerabilities-across-iphone-and-ipad.md",
-      "committedAt": "2026-12-16T00:00:23.787+05:30",
-      "title": "Apple iOS 27.3 Update Patches 137 Security Vulnerabilities Across iPhone and iPad"
+      "id": "inr4q40000",
+      "link": "https://cyberpress.org/oracle-virtualbox-7-2-24-update/",
+      "filePath": "cyberpress/pages/2026/12/16/oracle-virtualbox-7224-update-fixes-multiple-security-vulnerabilities.md",
+      "committedAt": "2026-12-16T12:00:23.953+05:30",
+      "title": "Oracle VirtualBox 7.2.24 Update Fixes Multiple Security Vulnerabilities"
     }
   ]
 }

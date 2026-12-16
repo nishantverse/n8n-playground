@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T12:00:23.953+05:30",
-  "lastLink": "https://cyberpress.org/oracle-virtualbox-7-2-24-update/",
-  "lastId": "inr4q40000",
-  "lastFilePath": "cyberpress/pages/2026/12/16/oracle-virtualbox-7224-update-fixes-multiple-security-vulnerabilities.md",
+  "updatedAt": "2026-12-17T00:00:23.667+05:30",
+  "lastLink": "https://cyberpress.org/redis-github-accounts/",
+  "lastId": "nazrme0000",
+  "lastFilePath": "cyberpress/pages/2026/12/16/redis-github-accounts-compromised-exposing-cicd-secrets-across-9-repositories.md",
   "items": [
     {
-      "id": "inr4q40000",
-      "link": "https://cyberpress.org/oracle-virtualbox-7-2-24-update/",
-      "filePath": "cyberpress/pages/2026/12/16/oracle-virtualbox-7224-update-fixes-multiple-security-vulnerabilities.md",
-      "committedAt": "2026-12-16T12:00:23.953+05:30",
-      "title": "Oracle VirtualBox 7.2.24 Update Fixes Multiple Security Vulnerabilities"
+      "id": "nazrme0000",
+      "link": "https://cyberpress.org/redis-github-accounts/",
+      "filePath": "cyberpress/pages/2026/12/16/redis-github-accounts-compromised-exposing-cicd-secrets-across-9-repositories.md",
+      "committedAt": "2026-12-17T00:00:23.667+05:30",
+      "title": "Redis GitHub Accounts Compromised, Exposing CI/CD Secrets Across 9 Repositories"
     }
   ]
 }

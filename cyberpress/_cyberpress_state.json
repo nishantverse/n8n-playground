@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T12:00:24.631+05:30",
-  "lastLink": "https://cyberpress.org/critical-cisco-firewall-zero-day/",
-  "lastId": "lxlap00000",
-  "lastFilePath": "cyberpress/pages/2026/12/17/hackers-exploit-critical-cisco-firewall-zero-day-for-unauthenticated-root-access.md",
+  "updatedAt": "2026-12-18T00:00:23.624+05:30",
+  "lastLink": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/",
+  "lastId": "1ljmvbv000",
+  "lastFilePath": "cyberpress/pages/2026/12/17/microsoft-reports-active-exploitation-of-critical-iis2bleed-security-vulnerabili.md",
   "items": [
     {
-      "id": "lxlap00000",
-      "link": "https://cyberpress.org/critical-cisco-firewall-zero-day/",
-      "filePath": "cyberpress/pages/2026/12/17/hackers-exploit-critical-cisco-firewall-zero-day-for-unauthenticated-root-access.md",
-      "committedAt": "2026-12-17T12:00:24.631+05:30",
-      "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access"
+      "id": "1ljmvbv000",
+      "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/17/microsoft-reports-active-exploitation-of-critical-iis2bleed-security-vulnerabili.md",
+      "committedAt": "2026-12-18T00:00:23.624+05:30",
+      "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability"
     }
   ]
 }

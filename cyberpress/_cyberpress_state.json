@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:00:23.667+05:30",
-  "lastLink": "https://cyberpress.org/redis-github-accounts/",
-  "lastId": "nazrme0000",
-  "lastFilePath": "cyberpress/pages/2026/12/16/redis-github-accounts-compromised-exposing-cicd-secrets-across-9-repositories.md",
+  "updatedAt": "2026-12-17T12:00:24.631+05:30",
+  "lastLink": "https://cyberpress.org/critical-cisco-firewall-zero-day/",
+  "lastId": "lxlap00000",
+  "lastFilePath": "cyberpress/pages/2026/12/17/hackers-exploit-critical-cisco-firewall-zero-day-for-unauthenticated-root-access.md",
   "items": [
     {
-      "id": "nazrme0000",
-      "link": "https://cyberpress.org/redis-github-accounts/",
-      "filePath": "cyberpress/pages/2026/12/16/redis-github-accounts-compromised-exposing-cicd-secrets-across-9-repositories.md",
-      "committedAt": "2026-12-17T00:00:23.667+05:30",
-      "title": "Redis GitHub Accounts Compromised, Exposing CI/CD Secrets Across 9 Repositories"
+      "id": "lxlap00000",
+      "link": "https://cyberpress.org/critical-cisco-firewall-zero-day/",
+      "filePath": "cyberpress/pages/2026/12/17/hackers-exploit-critical-cisco-firewall-zero-day-for-unauthenticated-root-access.md",
+      "committedAt": "2026-12-17T12:00:24.631+05:30",
+      "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access"
     }
   ]
 }

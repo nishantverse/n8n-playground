@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T00:00:23.624+05:30",
-  "lastLink": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/",
-  "lastId": "1ljmvbv000",
-  "lastFilePath": "cyberpress/pages/2026/12/17/microsoft-reports-active-exploitation-of-critical-iis2bleed-security-vulnerabili.md",
+  "updatedAt": "2026-12-18T12:00:29.925+05:30",
+  "lastLink": "https://cyberpress.org/php-releases-security-updates/",
+  "lastId": "15rhjum000",
+  "lastFilePath": "cyberpress/pages/2026/12/18/php-releases-security-updates-to-fix-critical-rce-and-command-injection-flaws.md",
   "items": [
     {
-      "id": "1ljmvbv000",
-      "link": "https://cyberpress.org/critical-iis2bleed-security-vulnerability/",
-      "filePath": "cyberpress/pages/2026/12/17/microsoft-reports-active-exploitation-of-critical-iis2bleed-security-vulnerabili.md",
-      "committedAt": "2026-12-18T00:00:23.624+05:30",
-      "title": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability"
+      "id": "15rhjum000",
+      "link": "https://cyberpress.org/php-releases-security-updates/",
+      "filePath": "cyberpress/pages/2026/12/18/php-releases-security-updates-to-fix-critical-rce-and-command-injection-flaws.md",
+      "committedAt": "2026-12-18T12:00:29.925+05:30",
+      "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws"
     }
   ]
 }

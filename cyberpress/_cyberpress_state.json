@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T12:00:29.925+05:30",
-  "lastLink": "https://cyberpress.org/php-releases-security-updates/",
-  "lastId": "15rhjum000",
-  "lastFilePath": "cyberpress/pages/2026/12/18/php-releases-security-updates-to-fix-critical-rce-and-command-injection-flaws.md",
+  "updatedAt": "2026-12-19T00:00:23.823+05:30",
+  "lastLink": "https://cyberpress.org/critical-sonicwall-sma-1000-flaw/",
+  "lastId": "1dlwdch000",
+  "lastFilePath": "cyberpress/pages/2026/12/18/hackers-could-exploit-critical-sonicwall-sma-1000-flaw-to-gain-unauthorized-acce.md",
   "items": [
     {
-      "id": "15rhjum000",
-      "link": "https://cyberpress.org/php-releases-security-updates/",
-      "filePath": "cyberpress/pages/2026/12/18/php-releases-security-updates-to-fix-critical-rce-and-command-injection-flaws.md",
-      "committedAt": "2026-12-18T12:00:29.925+05:30",
-      "title": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws"
+      "id": "1dlwdch000",
+      "link": "https://cyberpress.org/critical-sonicwall-sma-1000-flaw/",
+      "filePath": "cyberpress/pages/2026/12/18/hackers-could-exploit-critical-sonicwall-sma-1000-flaw-to-gain-unauthorized-acce.md",
+      "committedAt": "2026-12-19T00:00:23.823+05:30",
+      "title": "Hackers Could Exploit Critical SonicWall SMA 1000 Flaw to Gain Unauthorized Access"
     }
   ]
 }

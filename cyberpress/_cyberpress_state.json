@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:00:30.267+05:30",
-  "lastLink": "https://cyberpress.org/abbott-cancer-diagnostics-breach/",
-  "lastId": "15mxdpp000",
-  "lastFilePath": "cyberpress/pages/2026/12/18/abbott-cancer-diagnostics-breach-impacts-nearly-145-million-individuals.md",
+  "updatedAt": "2026-12-20T00:00:23.581+05:30",
+  "lastLink": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+  "lastId": "1i74ppz000",
+  "lastFilePath": "cyberpress/pages/2026/12/19/apache-traffic-server-fixes-39-security-vulnerabilities-including-critical-reque.md",
   "items": [
     {
-      "id": "15mxdpp000",
-      "link": "https://cyberpress.org/abbott-cancer-diagnostics-breach/",
-      "filePath": "cyberpress/pages/2026/12/18/abbott-cancer-diagnostics-breach-impacts-nearly-145-million-individuals.md",
-      "committedAt": "2026-12-19T12:00:30.267+05:30",
-      "title": "Abbott Cancer Diagnostics Breach Impacts Nearly 14.5 Million Individuals"
+      "id": "1i74ppz000",
+      "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
+      "filePath": "cyberpress/pages/2026/12/19/apache-traffic-server-fixes-39-security-vulnerabilities-including-critical-reque.md",
+      "committedAt": "2026-12-20T00:00:23.581+05:30",
+      "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws"
     }
   ]
 }

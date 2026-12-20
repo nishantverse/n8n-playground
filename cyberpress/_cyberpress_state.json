@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:00:29.875+05:30",
-  "lastLink": "https://cyberpress.org/critical-litellm-proxy-flaw/",
-  "lastId": "17en66w000",
-  "lastFilePath": "cyberpress/pages/2026/12/19/critical-litellm-proxy-flaw-enables-ssrf-attacks-and-unauthorized-admin-access.md",
+  "updatedAt": "2026-12-21T00:00:36.248+05:30",
+  "lastLink": "https://cyberpress.org/fake-browser-verification-suomirat/",
+  "lastId": "cwwge20000",
+  "lastFilePath": "cyberpress/pages/2026/12/19/hackers-use-fake-browser-verification-pages-to-install-suomirat-malware-on-windo.md",
   "items": [
     {
-      "id": "17en66w000",
-      "link": "https://cyberpress.org/critical-litellm-proxy-flaw/",
-      "filePath": "cyberpress/pages/2026/12/19/critical-litellm-proxy-flaw-enables-ssrf-attacks-and-unauthorized-admin-access.md",
-      "committedAt": "2026-12-20T12:00:29.875+05:30",
-      "title": "Critical LiteLLM Proxy Flaw Enables SSRF Attacks and Unauthorized Admin Access"
+      "id": "cwwge20000",
+      "link": "https://cyberpress.org/fake-browser-verification-suomirat/",
+      "filePath": "cyberpress/pages/2026/12/19/hackers-use-fake-browser-verification-pages-to-install-suomirat-malware-on-windo.md",
+      "committedAt": "2026-12-21T00:00:36.248+05:30",
+      "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows"
     }
   ]
 }

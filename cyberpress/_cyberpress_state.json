@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:00:23.581+05:30",
-  "lastLink": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
-  "lastId": "1i74ppz000",
-  "lastFilePath": "cyberpress/pages/2026/12/19/apache-traffic-server-fixes-39-security-vulnerabilities-including-critical-reque.md",
+  "updatedAt": "2026-12-20T12:00:29.875+05:30",
+  "lastLink": "https://cyberpress.org/critical-litellm-proxy-flaw/",
+  "lastId": "17en66w000",
+  "lastFilePath": "cyberpress/pages/2026/12/19/critical-litellm-proxy-flaw-enables-ssrf-attacks-and-unauthorized-admin-access.md",
   "items": [
     {
-      "id": "1i74ppz000",
-      "link": "https://cyberpress.org/apache-traffic-server-39-security-vulnerabilities/",
-      "filePath": "cyberpress/pages/2026/12/19/apache-traffic-server-fixes-39-security-vulnerabilities-including-critical-reque.md",
-      "committedAt": "2026-12-20T00:00:23.581+05:30",
-      "title": "Apache Traffic Server Fixes 39 Security Vulnerabilities, Including Critical Request Smuggling and Access Control Flaws"
+      "id": "17en66w000",
+      "link": "https://cyberpress.org/critical-litellm-proxy-flaw/",
+      "filePath": "cyberpress/pages/2026/12/19/critical-litellm-proxy-flaw-enables-ssrf-attacks-and-unauthorized-admin-access.md",
+      "committedAt": "2026-12-20T12:00:29.875+05:30",
+      "title": "Critical LiteLLM Proxy Flaw Enables SSRF Attacks and Unauthorized Admin Access"
     }
   ]
 }

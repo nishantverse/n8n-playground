@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:00:23.539+05:30",
-  "lastLink": "https://cyberpress.org/openai-gpt-6-2-cyber-ai-model/",
-  "lastId": "cghpoj0000",
-  "lastFilePath": "cyberpress/pages/2026/12/22/openai-launches-gpt-62-cyber-ai-model-to-discover-zero-day-vulnerabilities-and-p.md",
+  "updatedAt": "2026-12-23T00:00:24.031+05:30",
+  "lastLink": "https://cyberpress.org/critical-nemesiis-flaw/",
+  "lastId": "yku6vp0000",
+  "lastFilePath": "cyberpress/pages/2026/12/22/hackers-use-ai-agents-to-exploit-critical-nemesiis-flaw-steal-credentials-and-ex.md",
   "items": [
     {
-      "id": "cghpoj0000",
-      "link": "https://cyberpress.org/openai-gpt-6-2-cyber-ai-model/",
-      "filePath": "cyberpress/pages/2026/12/22/openai-launches-gpt-62-cyber-ai-model-to-discover-zero-day-vulnerabilities-and-p.md",
-      "committedAt": "2026-12-22T12:00:23.539+05:30",
-      "title": "OpenAI Launches GPT-6.2 Cyber AI Model to Discover Zero-Day Vulnerabilities and Patch Software Without Source Code"
+      "id": "yku6vp0000",
+      "link": "https://cyberpress.org/critical-nemesiis-flaw/",
+      "filePath": "cyberpress/pages/2026/12/22/hackers-use-ai-agents-to-exploit-critical-nemesiis-flaw-steal-credentials-and-ex.md",
+      "committedAt": "2026-12-23T00:00:24.031+05:30",
+      "title": "Hackers Use AI Agents to Exploit Critical NemesIIS Flaw, Steal Credentials and Exfiltrate Database Data"
     }
   ]
 }

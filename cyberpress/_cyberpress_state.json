@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:00:23.580+05:30",
-  "lastLink": "https://cyberpress.org/w3c-html-validator/",
-  "lastId": "16ln20g000",
-  "lastFilePath": "cyberpress/pages/2026/12/23/critical-rce-vulnerability-in-w3c-html-validator-exposes-internal-systems-to-hac.md",
+  "updatedAt": "2026-12-24T00:00:24.671+05:30",
+  "lastLink": "https://cyberpress.org/nemesiis-rce-flaw/",
+  "lastId": "6m633e0000",
+  "lastFilePath": "cyberpress/pages/2026/12/23/nemesiis-rce-flaw-triggers-406000-exploitation-attempts-against-microsoft-iis-se.md",
   "items": [
     {
-      "id": "16ln20g000",
-      "link": "https://cyberpress.org/w3c-html-validator/",
-      "filePath": "cyberpress/pages/2026/12/23/critical-rce-vulnerability-in-w3c-html-validator-exposes-internal-systems-to-hac.md",
-      "committedAt": "2026-12-23T12:00:23.580+05:30",
-      "title": "Critical RCE Vulnerability in W3C HTML Validator Exposes Internal Systems to Hackers"
+      "id": "6m633e0000",
+      "link": "https://cyberpress.org/nemesiis-rce-flaw/",
+      "filePath": "cyberpress/pages/2026/12/23/nemesiis-rce-flaw-triggers-406000-exploitation-attempts-against-microsoft-iis-se.md",
+      "committedAt": "2026-12-24T00:00:24.671+05:30",
+      "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide"
     }
   ]
 }

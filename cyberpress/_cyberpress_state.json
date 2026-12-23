@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:00:24.031+05:30",
-  "lastLink": "https://cyberpress.org/critical-nemesiis-flaw/",
-  "lastId": "yku6vp0000",
-  "lastFilePath": "cyberpress/pages/2026/12/22/hackers-use-ai-agents-to-exploit-critical-nemesiis-flaw-steal-credentials-and-ex.md",
+  "updatedAt": "2026-12-23T12:00:23.580+05:30",
+  "lastLink": "https://cyberpress.org/w3c-html-validator/",
+  "lastId": "16ln20g000",
+  "lastFilePath": "cyberpress/pages/2026/12/23/critical-rce-vulnerability-in-w3c-html-validator-exposes-internal-systems-to-hac.md",
   "items": [
     {
-      "id": "yku6vp0000",
-      "link": "https://cyberpress.org/critical-nemesiis-flaw/",
-      "filePath": "cyberpress/pages/2026/12/22/hackers-use-ai-agents-to-exploit-critical-nemesiis-flaw-steal-credentials-and-ex.md",
-      "committedAt": "2026-12-23T00:00:24.031+05:30",
-      "title": "Hackers Use AI Agents to Exploit Critical NemesIIS Flaw, Steal Credentials and Exfiltrate Database Data"
+      "id": "16ln20g000",
+      "link": "https://cyberpress.org/w3c-html-validator/",
+      "filePath": "cyberpress/pages/2026/12/23/critical-rce-vulnerability-in-w3c-html-validator-exposes-internal-systems-to-hac.md",
+      "committedAt": "2026-12-23T12:00:23.580+05:30",
+      "title": "Critical RCE Vulnerability in W3C HTML Validator Exposes Internal Systems to Hackers"
     }
   ]
 }

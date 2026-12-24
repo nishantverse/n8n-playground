@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T00:00:24.671+05:30",
-  "lastLink": "https://cyberpress.org/nemesiis-rce-flaw/",
-  "lastId": "6m633e0000",
-  "lastFilePath": "cyberpress/pages/2026/12/23/nemesiis-rce-flaw-triggers-406000-exploitation-attempts-against-microsoft-iis-se.md",
+  "updatedAt": "2026-12-24T12:00:23.546+05:30",
+  "lastLink": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
+  "lastId": "1bzze1x000",
+  "lastFilePath": "cyberpress/pages/2026/12/24/linux-kernel-discloses-548-cves-in-one-day-including-14-year-old-memory-leak-vul.md",
   "items": [
     {
-      "id": "6m633e0000",
-      "link": "https://cyberpress.org/nemesiis-rce-flaw/",
-      "filePath": "cyberpress/pages/2026/12/23/nemesiis-rce-flaw-triggers-406000-exploitation-attempts-against-microsoft-iis-se.md",
-      "committedAt": "2026-12-24T00:00:24.671+05:30",
-      "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide"
+      "id": "1bzze1x000",
+      "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
+      "filePath": "cyberpress/pages/2026/12/24/linux-kernel-discloses-548-cves-in-one-day-including-14-year-old-memory-leak-vul.md",
+      "committedAt": "2026-12-24T12:00:23.546+05:30",
+      "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability"
     }
   ]
 }

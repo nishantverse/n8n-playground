@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:00:23.546+05:30",
-  "lastLink": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
-  "lastId": "1bzze1x000",
-  "lastFilePath": "cyberpress/pages/2026/12/24/linux-kernel-discloses-548-cves-in-one-day-including-14-year-old-memory-leak-vul.md",
+  "updatedAt": "2026-12-25T00:00:23.463+05:30",
+  "lastLink": "https://cyberpress.org/coruna-clickfix-share-site/",
+  "lastId": "100ys48000",
+  "lastFilePath": "cyberpress/pages/2026/12/24/coruna-iphone-exploit-kit-found-on-website-delivering-clickfix-windows-malware.md",
   "items": [
     {
-      "id": "1bzze1x000",
-      "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
-      "filePath": "cyberpress/pages/2026/12/24/linux-kernel-discloses-548-cves-in-one-day-including-14-year-old-memory-leak-vul.md",
-      "committedAt": "2026-12-24T12:00:23.546+05:30",
-      "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability"
+      "id": "100ys48000",
+      "link": "https://cyberpress.org/coruna-clickfix-share-site/",
+      "filePath": "cyberpress/pages/2026/12/24/coruna-iphone-exploit-kit-found-on-website-delivering-clickfix-windows-malware.md",
+      "committedAt": "2026-12-25T00:00:23.463+05:30",
+      "title": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware"
     }
   ]
 }

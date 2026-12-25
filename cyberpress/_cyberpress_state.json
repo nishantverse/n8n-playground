@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T12:00:30.145+05:30",
-  "lastLink": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
-  "lastId": "rl9ku20000",
-  "lastFilePath": "cyberpress/pages/2026/12/24/critical-wordpress-file-upload-flaws-let-hackers-execute-php-code-without-authen.md",
+  "updatedAt": "2026-12-26T00:00:23.564+05:30",
+  "lastLink": "https://cyberpress.org/kfc-japan-data-breach/",
+  "lastId": "15x3sr0000",
+  "lastFilePath": "cyberpress/pages/2026/12/25/kfc-japan-data-breach-may-expose-1745-million-customers-personal-data-and-prepai.md",
   "items": [
     {
-      "id": "rl9ku20000",
-      "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
-      "filePath": "cyberpress/pages/2026/12/24/critical-wordpress-file-upload-flaws-let-hackers-execute-php-code-without-authen.md",
-      "committedAt": "2026-12-25T12:00:30.145+05:30",
-      "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication"
+      "id": "15x3sr0000",
+      "link": "https://cyberpress.org/kfc-japan-data-breach/",
+      "filePath": "cyberpress/pages/2026/12/25/kfc-japan-data-breach-may-expose-1745-million-customers-personal-data-and-prepai.md",
+      "committedAt": "2026-12-26T00:00:23.564+05:30",
+      "title": "KFC Japan Data Breach May Expose 17.45 Million Customers’ Personal Data and Prepaid Card PINs"
     }
   ]
 }

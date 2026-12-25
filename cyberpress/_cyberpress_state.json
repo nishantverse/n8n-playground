@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T00:00:23.463+05:30",
-  "lastLink": "https://cyberpress.org/coruna-clickfix-share-site/",
-  "lastId": "100ys48000",
-  "lastFilePath": "cyberpress/pages/2026/12/24/coruna-iphone-exploit-kit-found-on-website-delivering-clickfix-windows-malware.md",
+  "updatedAt": "2026-12-25T12:00:30.145+05:30",
+  "lastLink": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
+  "lastId": "rl9ku20000",
+  "lastFilePath": "cyberpress/pages/2026/12/24/critical-wordpress-file-upload-flaws-let-hackers-execute-php-code-without-authen.md",
   "items": [
     {
-      "id": "100ys48000",
-      "link": "https://cyberpress.org/coruna-clickfix-share-site/",
-      "filePath": "cyberpress/pages/2026/12/24/coruna-iphone-exploit-kit-found-on-website-delivering-clickfix-windows-malware.md",
-      "committedAt": "2026-12-25T00:00:23.463+05:30",
-      "title": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware"
+      "id": "rl9ku20000",
+      "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
+      "filePath": "cyberpress/pages/2026/12/24/critical-wordpress-file-upload-flaws-let-hackers-execute-php-code-without-authen.md",
+      "committedAt": "2026-12-25T12:00:30.145+05:30",
+      "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication"
     }
   ]
 }

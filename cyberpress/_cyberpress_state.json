@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:00:29.840+05:30",
-  "lastLink": "https://cyberpress.org/apple-airdrop-vulnerability/",
-  "lastId": "sxy5a30000",
-  "lastFilePath": "cyberpress/pages/2026/12/25/apple-airdrop-vulnerability-forces-iphones-to-open-malicious-pdf-files-automatic.md",
+  "updatedAt": "2026-12-27T00:00:23.457+05:30",
+  "lastLink": "https://cyberpress.org/microsoft-iis-vulnerability-2/",
+  "lastId": "1x327q7000",
+  "lastFilePath": "cyberpress/pages/2026/12/26/microsoft-iis-vulnerability-exploited-to-compromise-over-110-servers-in-just-34-.md",
   "items": [
     {
-      "id": "sxy5a30000",
-      "link": "https://cyberpress.org/apple-airdrop-vulnerability/",
-      "filePath": "cyberpress/pages/2026/12/25/apple-airdrop-vulnerability-forces-iphones-to-open-malicious-pdf-files-automatic.md",
-      "committedAt": "2026-12-26T12:00:29.840+05:30",
-      "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically"
+      "id": "1x327q7000",
+      "link": "https://cyberpress.org/microsoft-iis-vulnerability-2/",
+      "filePath": "cyberpress/pages/2026/12/26/microsoft-iis-vulnerability-exploited-to-compromise-over-110-servers-in-just-34-.md",
+      "committedAt": "2026-12-27T00:00:23.457+05:30",
+      "title": "Microsoft IIS Vulnerability Exploited to Compromise Over 110 Servers in Just 34 Hours"
     }
   ]
 }

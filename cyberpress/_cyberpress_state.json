@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T00:00:23.564+05:30",
-  "lastLink": "https://cyberpress.org/kfc-japan-data-breach/",
-  "lastId": "15x3sr0000",
-  "lastFilePath": "cyberpress/pages/2026/12/25/kfc-japan-data-breach-may-expose-1745-million-customers-personal-data-and-prepai.md",
+  "updatedAt": "2026-12-26T12:00:29.840+05:30",
+  "lastLink": "https://cyberpress.org/apple-airdrop-vulnerability/",
+  "lastId": "sxy5a30000",
+  "lastFilePath": "cyberpress/pages/2026/12/25/apple-airdrop-vulnerability-forces-iphones-to-open-malicious-pdf-files-automatic.md",
   "items": [
     {
-      "id": "15x3sr0000",
-      "link": "https://cyberpress.org/kfc-japan-data-breach/",
-      "filePath": "cyberpress/pages/2026/12/25/kfc-japan-data-breach-may-expose-1745-million-customers-personal-data-and-prepai.md",
-      "committedAt": "2026-12-26T00:00:23.564+05:30",
-      "title": "KFC Japan Data Breach May Expose 17.45 Million Customers’ Personal Data and Prepaid Card PINs"
+      "id": "sxy5a30000",
+      "link": "https://cyberpress.org/apple-airdrop-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/25/apple-airdrop-vulnerability-forces-iphones-to-open-malicious-pdf-files-automatic.md",
+      "committedAt": "2026-12-26T12:00:29.840+05:30",
+      "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically"
     }
   ]
 }

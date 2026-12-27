@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:00:23.457+05:30",
-  "lastLink": "https://cyberpress.org/microsoft-iis-vulnerability-2/",
-  "lastId": "1x327q7000",
-  "lastFilePath": "cyberpress/pages/2026/12/26/microsoft-iis-vulnerability-exploited-to-compromise-over-110-servers-in-just-34-.md",
+  "updatedAt": "2026-12-27T12:00:29.805+05:30",
+  "lastLink": "https://cyberpress.org/critical-adminer-vulnerability/",
+  "lastId": "1und4ii000",
+  "lastFilePath": "cyberpress/pages/2026/12/26/critical-adminer-vulnerability-allows-unauthenticated-attackers-to-execute-remot.md",
   "items": [
     {
-      "id": "1x327q7000",
-      "link": "https://cyberpress.org/microsoft-iis-vulnerability-2/",
-      "filePath": "cyberpress/pages/2026/12/26/microsoft-iis-vulnerability-exploited-to-compromise-over-110-servers-in-just-34-.md",
-      "committedAt": "2026-12-27T00:00:23.457+05:30",
-      "title": "Microsoft IIS Vulnerability Exploited to Compromise Over 110 Servers in Just 34 Hours"
+      "id": "1und4ii000",
+      "link": "https://cyberpress.org/critical-adminer-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/26/critical-adminer-vulnerability-allows-unauthenticated-attackers-to-execute-remot.md",
+      "committedAt": "2026-12-27T12:00:29.805+05:30",
+      "title": "Critical Adminer Vulnerability Allows Unauthenticated Attackers to Execute Remote Code on Servers"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:00:29.805+05:30",
-  "lastLink": "https://cyberpress.org/critical-adminer-vulnerability/",
-  "lastId": "1und4ii000",
-  "lastFilePath": "cyberpress/pages/2026/12/26/critical-adminer-vulnerability-allows-unauthenticated-attackers-to-execute-remot.md",
+  "updatedAt": "2026-12-28T00:00:42.798+05:30",
+  "lastLink": "https://cyberpress.org/coinbase-deposit-processing-bug/",
+  "lastId": "1qqj68v000",
+  "lastFilePath": "cyberpress/pages/2026/12/26/coinbase-deposit-processing-bug-exploited-to-steal-an-estimated-856-million.md",
   "items": [
     {
-      "id": "1und4ii000",
-      "link": "https://cyberpress.org/critical-adminer-vulnerability/",
-      "filePath": "cyberpress/pages/2026/12/26/critical-adminer-vulnerability-allows-unauthenticated-attackers-to-execute-remot.md",
-      "committedAt": "2026-12-27T12:00:29.805+05:30",
-      "title": "Critical Adminer Vulnerability Allows Unauthenticated Attackers to Execute Remote Code on Servers"
+      "id": "1qqj68v000",
+      "link": "https://cyberpress.org/coinbase-deposit-processing-bug/",
+      "filePath": "cyberpress/pages/2026/12/26/coinbase-deposit-processing-bug-exploited-to-steal-an-estimated-856-million.md",
+      "committedAt": "2026-12-28T00:00:42.798+05:30",
+      "title": "Coinbase Deposit Processing Bug Exploited to Steal an Estimated $85.6 Million"
     }
   ]
 }

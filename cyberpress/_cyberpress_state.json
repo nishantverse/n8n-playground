@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:00:30.070+05:30",
-  "lastLink": "https://cyberpress.org/vodafone-data-breach/",
-  "lastId": "1m7udwi000",
-  "lastFilePath": "cyberpress/pages/2026/12/28/vodafone-data-breach-exposes-customers-bank-account-details-and-partial-payment-.md",
+  "updatedAt": "2026-12-29T00:00:23.456+05:30",
+  "lastLink": "https://cyberpress.org/linux-tcp-rce-exploit/",
+  "lastId": "18p9upo000",
+  "lastFilePath": "cyberpress/pages/2026/12/28/new-linux-tcp-rce-exploit-enables-pre-authentication-root-access-on-unpatched-se.md",
   "items": [
     {
-      "id": "1m7udwi000",
-      "link": "https://cyberpress.org/vodafone-data-breach/",
-      "filePath": "cyberpress/pages/2026/12/28/vodafone-data-breach-exposes-customers-bank-account-details-and-partial-payment-.md",
-      "committedAt": "2026-12-28T12:00:30.070+05:30",
-      "title": "Vodafone Data Breach Exposes Customers’ Bank Account Details and Partial Payment Card Information"
+      "id": "18p9upo000",
+      "link": "https://cyberpress.org/linux-tcp-rce-exploit/",
+      "filePath": "cyberpress/pages/2026/12/28/new-linux-tcp-rce-exploit-enables-pre-authentication-root-access-on-unpatched-se.md",
+      "committedAt": "2026-12-29T00:00:23.456+05:30",
+      "title": "New Linux TCP RCE Exploit Enables Pre-Authentication Root Access on Unpatched Servers"
     }
   ]
 }

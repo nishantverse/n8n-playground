@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:00:30.313+05:30",
-  "lastLink": "https://cyberpress.org/citrix-cloud-security-breach/",
-  "lastId": "54q4810000",
-  "lastFilePath": "cyberpress/pages/2026/12/29/citrix-cloud-security-breach-exposes-api-keys-access-tokens-and-customer-informa.md",
+  "updatedAt": "2026-12-30T00:00:23.856+05:30",
+  "lastLink": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
+  "lastId": "1eqrtg0000",
+  "lastFilePath": "cyberpress/pages/2026/12/29/hackers-actively-exploit-critical-halopsa-zero-day-vulnerability-to-gain-system-.md",
   "items": [
     {
-      "id": "54q4810000",
-      "link": "https://cyberpress.org/citrix-cloud-security-breach/",
-      "filePath": "cyberpress/pages/2026/12/29/citrix-cloud-security-breach-exposes-api-keys-access-tokens-and-customer-informa.md",
-      "committedAt": "2026-12-29T12:00:30.313+05:30",
-      "title": "Citrix Cloud Security Breach Exposes API Keys, Access Tokens and Customer Information"
+      "id": "1eqrtg0000",
+      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/29/hackers-actively-exploit-critical-halopsa-zero-day-vulnerability-to-gain-system-.md",
+      "committedAt": "2026-12-30T00:00:23.856+05:30",
+      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access"
     }
   ]
 }

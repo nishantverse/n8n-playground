@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T00:00:23.856+05:30",
-  "lastLink": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
-  "lastId": "1eqrtg0000",
-  "lastFilePath": "cyberpress/pages/2026/12/29/hackers-actively-exploit-critical-halopsa-zero-day-vulnerability-to-gain-system-.md",
+  "updatedAt": "2026-12-30T12:00:30.927+05:30",
+  "lastLink": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/",
+  "lastId": "42y99i0000",
+  "lastFilePath": "cyberpress/pages/2026/12/30/critical-tp-link-omada-controller-rce-vulnerability-allows-unauthenticated-attac.md",
   "items": [
     {
-      "id": "1eqrtg0000",
-      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
-      "filePath": "cyberpress/pages/2026/12/29/hackers-actively-exploit-critical-halopsa-zero-day-vulnerability-to-gain-system-.md",
-      "committedAt": "2026-12-30T00:00:23.856+05:30",
-      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access"
+      "id": "42y99i0000",
+      "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/30/critical-tp-link-omada-controller-rce-vulnerability-allows-unauthenticated-attac.md",
+      "committedAt": "2026-12-30T12:00:30.927+05:30",
+      "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code"
     }
   ]
 }

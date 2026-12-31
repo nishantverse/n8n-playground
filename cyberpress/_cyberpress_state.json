@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:00:23.856+05:30",
-  "lastLink": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
-  "lastId": "1buo26e000",
-  "lastFilePath": "cyberpress/pages/2026/12/30/hackers-exploit-critical-papercut-ngmf-vulnerabilities-to-execute-remote-code-on.md",
+  "updatedAt": "2026-12-31T12:00:23.689+05:30",
+  "lastLink": "https://cyberpress.org/zoho-confirms-data-breach/",
+  "lastId": "1e66sui000",
+  "lastFilePath": "cyberpress/pages/2026/12/31/zoho-confirms-data-breach-after-social-engineering-attack-compromises-employee-a.md",
   "items": [
     {
-      "id": "1buo26e000",
-      "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
-      "filePath": "cyberpress/pages/2026/12/30/hackers-exploit-critical-papercut-ngmf-vulnerabilities-to-execute-remote-code-on.md",
-      "committedAt": "2026-12-31T00:00:23.856+05:30",
-      "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers"
+      "id": "1e66sui000",
+      "link": "https://cyberpress.org/zoho-confirms-data-breach/",
+      "filePath": "cyberpress/pages/2026/12/31/zoho-confirms-data-breach-after-social-engineering-attack-compromises-employee-a.md",
+      "committedAt": "2026-12-31T12:00:23.689+05:30",
+      "title": "Zoho Confirms Data Breach After Social Engineering Attack Compromises Employee Accounts"
     }
   ]
 }

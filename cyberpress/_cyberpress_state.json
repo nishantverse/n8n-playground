@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T00:00:24.213+05:30",
-  "lastLink": "https://cyberpress.org/p7-iphone-malware/",
-  "lastId": "1wxgdgo000",
-  "lastFilePath": "cyberpress/pages/2026/12/31/p7-iphone-malware-spreads-through-google-ads-to-target-passwords-and-crypto-wall.md",
+  "updatedAt": "2027-01-01T12:00:30.297+05:30",
+  "lastLink": "https://cyberpress.org/github-actions-security-flaw/",
+  "lastId": "1b0idik000",
+  "lastFilePath": "cyberpress/pages/2026/12/31/github-actions-security-flaw-could-let-hackers-compromise-cicd-workflows.md",
   "items": [
     {
-      "id": "1wxgdgo000",
-      "link": "https://cyberpress.org/p7-iphone-malware/",
-      "filePath": "cyberpress/pages/2026/12/31/p7-iphone-malware-spreads-through-google-ads-to-target-passwords-and-crypto-wall.md",
-      "committedAt": "2027-01-01T00:00:24.213+05:30",
-      "title": "P7 iPhone Malware Spreads Through Google Ads to Target Passwords and Crypto Wallets"
+      "id": "1b0idik000",
+      "link": "https://cyberpress.org/github-actions-security-flaw/",
+      "filePath": "cyberpress/pages/2026/12/31/github-actions-security-flaw-could-let-hackers-compromise-cicd-workflows.md",
+      "committedAt": "2027-01-01T12:00:30.297+05:30",
+      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:00:30.297+05:30",
-  "lastLink": "https://cyberpress.org/github-actions-security-flaw/",
-  "lastId": "1b0idik000",
-  "lastFilePath": "cyberpress/pages/2026/12/31/github-actions-security-flaw-could-let-hackers-compromise-cicd-workflows.md",
+  "updatedAt": "2027-01-02T00:00:23.591+05:30",
+  "lastLink": "https://cyberpress.org/foxit-security-breach/",
+  "lastId": "1r571ir000",
+  "lastFilePath": "cyberpress/pages/2027/01/01/foxit-security-breach-exposes-customer-microsoft-entra-id-apps-to-unauthorized-a.md",
   "items": [
     {
-      "id": "1b0idik000",
-      "link": "https://cyberpress.org/github-actions-security-flaw/",
-      "filePath": "cyberpress/pages/2026/12/31/github-actions-security-flaw-could-let-hackers-compromise-cicd-workflows.md",
-      "committedAt": "2027-01-01T12:00:30.297+05:30",
-      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows"
+      "id": "1r571ir000",
+      "link": "https://cyberpress.org/foxit-security-breach/",
+      "filePath": "cyberpress/pages/2027/01/01/foxit-security-breach-exposes-customer-microsoft-entra-id-apps-to-unauthorized-a.md",
+      "committedAt": "2027-01-02T00:00:23.591+05:30",
+      "title": "Foxit Security Breach Exposes Customer Microsoft Entra ID Apps to Unauthorized Access"
     }
   ]
 }

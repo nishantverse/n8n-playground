@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:00:23.591+05:30",
-  "lastLink": "https://cyberpress.org/foxit-security-breach/",
-  "lastId": "1r571ir000",
-  "lastFilePath": "cyberpress/pages/2027/01/01/foxit-security-breach-exposes-customer-microsoft-entra-id-apps-to-unauthorized-a.md",
+  "updatedAt": "2027-01-02T12:00:23.624+05:30",
+  "lastLink": "https://cyberpress.org/projectdiscovery-supply-chain-attack/",
+  "lastId": "8cwctc0000",
+  "lastFilePath": "cyberpress/pages/2027/01/01/malicious-signed-nuclei-templates-expose-cloud-credentials-in-projectdiscovery-s.md",
   "items": [
     {
-      "id": "1r571ir000",
-      "link": "https://cyberpress.org/foxit-security-breach/",
-      "filePath": "cyberpress/pages/2027/01/01/foxit-security-breach-exposes-customer-microsoft-entra-id-apps-to-unauthorized-a.md",
-      "committedAt": "2027-01-02T00:00:23.591+05:30",
-      "title": "Foxit Security Breach Exposes Customer Microsoft Entra ID Apps to Unauthorized Access"
+      "id": "8cwctc0000",
+      "link": "https://cyberpress.org/projectdiscovery-supply-chain-attack/",
+      "filePath": "cyberpress/pages/2027/01/01/malicious-signed-nuclei-templates-expose-cloud-credentials-in-projectdiscovery-s.md",
+      "committedAt": "2027-01-02T12:00:23.624+05:30",
+      "title": "Malicious Signed Nuclei Templates Expose Cloud Credentials in ProjectDiscovery Supply Chain Attack"
     }
   ]
 }
